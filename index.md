@@ -1,6 +1,6 @@
-# PassX Vault Support
+# PassVaultX Support
 
-PassX Vault keeps your passwords in a KeePass vault file (.kdbx) that **you** choose where to store: on your iPhone, in iCloud Drive, or in another storage app such as Dropbox. The same file works with KeePass, KeePassXC and other KeePass apps on your computer. PassX has no accounts and no servers of its own.
+PassVaultX keeps your passwords in a KeePass vault file (.kdbx) that **you** choose where to store: on your iPhone, in iCloud Drive, or in another storage app such as Dropbox. The same file works with KeePass, KeePassXC and other KeePass apps on your computer. PassX has no accounts and no servers of its own.
 
 **Getting started**
 - **Use an existing vault:** tap **+** → **Open vault…** and pick your .kdbx file in Files. Enter the master password (and choose the key file, if your vault uses one).

@@ -1,8 +1,8 @@
-# PassX Vault Privacy Policy
+# PassVaultX Privacy Policy
 
 _Effective date: November 30, 2026_
 
-PassX Vault ("PassX", "the app") is a password manager for KeePass vault files. Your passwords are yours: PassX is designed so that nobody else — including us — can see them.
+PassVaultX ("PassX", "the app") is a password manager for KeePass vault files. Your passwords are yours: PassX is designed so that nobody else — including us — can see them.
 
 ## Information we collect
 **None.** PassX does not collect, transmit or share any personal information or usage data. It has no accounts, no servers, no ads, no analytics and no tracking. PassX itself does not send anything over the internet.
